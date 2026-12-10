@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Interaktif Edukasi — Portofolio Multimedia Interaktif</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand-block">
+      <p class="eyebrow">Prototipe Peta Budaya Interaktif</p>
+      <h1 id="app-title">Atlas Interaktif Warisan &amp; Ekosistem Nusantara</h1>
+      <p class="subtitle" id="app-subtitle">Eksplorasi Spasial, Media Berlapis, dan Tantangan Edukasi Berbasis Dataset</p>
+    </div>
+
+    <div class="header-right">
+      <nav class="main-nav" aria-label="Navigasi utama aplikasi">
+        <button class="nav-btn is-active" data-view="map" type="button">Peta Eksplorasi</button>
+        <button class="nav-btn" data-view="catalog" type="button">Katalog Lokasi</button>
+        <button class="nav-btn" data-view="challenge" type="button">Mode Tantangan</button>
+        <button class="nav-btn" data-view="about" type="button">Tentang &amp; Data</button>
+      </nav>
+
+      <div class="progress-box" aria-live="polite">
+        <span id="progress-text">0 / 0 lokasi dieksplorasi</span>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls-strip">
+    <div class="search-wrap">
+      <input
+        id="search-input"
+        class="search-input"
+        type="search"
+        placeholder="Cari lokasi, provinsi, kategori, atau kata kunci..."
+        aria-label="Cari lokasi"
+      />
+      <button id="clear-search-btn" class="ghost-btn" type="button" hidden>Reset Cari</button>
+    </div>
+
+    <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter kategori lokasi">
+      <button class="filter-btn is-active" data-category="all" type="button">Semua</button>
+    </div>
+  </div>
+
+  <!-- VIEW 1: PETA EKSPLORASI -->
+  <main id="view-map" class="workspace view-section is-active">
+    <section class="map-column" aria-label="Kanvas peta interaktif">
+      <div class="map-toolbar">
+        <span id="map-count-label" class="meta-pill">0 titik tampil</span>
+        <button id="reset-view-btn" class="reset-view-btn" type="button">Reset Peta</button>
+      </div>
+
+      <div class="map-stage" id="map-stage">
+        <div id="map" class="leaflet-map" role="region" aria-label="Peta geografis interaktif"></div>
+      </div>
+
+      <p class="map-hint">Klik penanda lokasi pada peta untuk membuka materi, media/audio, bank soal, dan metadata sumber.</p>
+    </section>
+
+    <aside class="detail-column" id="detail-panel" aria-label="Panel informasi dan kuis lokasi">
+      <div class="empty-state">
+        <h2>Mulai Eksplorasi Peta</h2>
+        <p>Pilih titik lokasi pada peta untuk membaca ringkasan edukasi, media, dan menguji pemahamanmu.</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- VIEW 2: KATALOG LOKASI -->
+  <section id="view-catalog" class="container view-section" aria-label="Katalog lokasi">
+    <div class="section-head">
+      <div>
+        <h2>Katalog &amp; Direktori Lokasi</h2>
+        <p class="section-desc">Telusuri seluruh titik dalam dataset, lalu lompat langsung ke posisinya di peta.</p>
+      </div>
+      <span id="catalog-count" class="meta-pill">0 lokasi</span>
+    </div>
+    <div id="catalog-grid" class="catalog-grid"></div>
+  </section>
+
+  <!-- VIEW 3: MODE TANTANGAN -->
+  <section id="view-challenge" class="container view-section" aria-label="Mode tantangan kuis">
+    <div class="section-head">
+      <div>
+        <h2>Mode Tantangan Lintas Lokasi</h2>
+        <p class="section-desc">Uji pemahamanmu dari kumpulan soal lintas lokasi dan kategori pada dataset.</p>
+      </div>
+      <div class="challenge-controls">
+        <label for="challenge-count-select" class="sr-only">Jumlah soal</label>
+        <select id="challenge-count-select" class="select-input">
+          <option value="5">5 Soal</option>
+          <option value="8">8 Soal</option>
+          <option value="12">Semua Soal (maks. 12)</option>
+        </select>
+        <button id="start-challenge-btn" class="primary-btn" type="button">Mulai Tantangan Baru</button>
+      </div>
+    </div>
+
+    <div id="challenge-stage" class="challenge-card"></div>
+  </section>
+
+  <!-- VIEW 4: TENTANG & DATA -->
+  <section id="view-about" class="container view-section" aria-label="Tentang proyek dan metodologi data">
+    <div id="about-content" class="about-grid"></div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

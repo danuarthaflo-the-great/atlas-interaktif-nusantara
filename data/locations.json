@@ -1,0 +1,738 @@
+{
+  "siteConfig": {
+    "title": "Atlas Interaktif Warisan & Ekosistem Nusantara",
+    "subtitle": "Eksplorasi Spasial, Media Berlapis, dan Tantangan Edukasi Berbasis Dataset",
+    "defaultView": {
+      "center": [-2.5, 118.0],
+      "zoom": 5
+    },
+    "categories": [
+      {
+        "id": "budaya",
+        "label": "Budaya",
+        "description": "Tradisi, sistem sosial, dan warisan kearifan lokal"
+      },
+      {
+        "id": "ekosistem",
+        "label": "Ekosistem",
+        "description": "Keanekaragaman hayati, bentang alam, dan konservasi"
+      },
+      {
+        "id": "sejarah",
+        "label": "Sejarah",
+        "description": "Situs purbakala, jejak peradaban, dan jalur konektivitas"
+      }
+    ],
+    "navigation": {
+      "views": [
+        { "id": "map", "label": "Peta Eksplorasi" },
+        { "id": "catalog", "label": "Katalog Lokasi" },
+        { "id": "challenge", "label": "Mode Tantangan" },
+        { "id": "about", "label": "Tentang & Data" }
+      ],
+      "detailTabs": [
+        { "id": "overview", "label": "Ringkasan" },
+        { "id": "media", "label": "Media & Audio" },
+        { "id": "quiz", "label": "Bank Soal" },
+        { "id": "data", "label": "Data & Sumber" }
+      ]
+    },
+    "datasetMeta": {
+      "version": "1.2.0",
+      "lastUpdated": "2026-12-10",
+      "licenseNote": "Kurasi data geospasial dan edukasi terbuka untuk portofolio multimedia interaktif."
+    }
+  },
+  "locations": [
+    {
+      "id": "kotagede-yogyakarta",
+      "name": "Kotagede, Yogyakarta",
+      "region": "DI Yogyakarta",
+      "category": "budaya",
+      "tags": ["kerajinan perak", "arsitektur jawa", "warisan kota"],
+      "position": {
+        "lat": -7.8286,
+        "lng": 110.3982,
+        "focusZoom": 12
+      },
+      "summary": "Kawasan bersejarah di perbatasan Kota Yogyakarta dan Kabupaten Bantul yang dikenal sebagai sentra kerajinan perak serta pelestarian tata ruang kampung tradisional.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Tata Ruang & Sejarah Kawasan",
+          "body": "Pola gang, lorong, dan rumah tradisional membentuk karakter sosial yang khas di Kotagede."
+        },
+        {
+          "step": 2,
+          "title": "Kriya Perak Turun-Temurun",
+          "body": "Keterampilan pengerjaan logam perak menjadi ciri khas ekonomi kreatif lokal yang terus beradaptasi."
+        }
+      ],
+      "keyTakeaway": "Pelestarian warisan budaya lokal lebih kuat ketika nilai sejarah dan tradisi terhubung dengan keberlanjutan ekonomi warga.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Kawasan bersejarah dan sentra kerajinan perak Kotagede"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Kotagede",
+          "transcript": "Kotagede memadukan jejak sejarah kawasan dan tradisi kriya perak yang diwariskan lintas generasi."
+        }
+      },
+      "questions": [
+        {
+          "id": "kotagede-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Kerajinan logam apa yang paling identik dengan kawasan Kotagede?",
+          "options": [
+            "Kerajinan perak",
+            "Tenun ikat",
+            "Ukiran batu kapur"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kotagede dikenal luas sebagai pusat kerajinan perak tradisional di Yogyakarta."
+        },
+        {
+          "id": "kotagede-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Mengapa keterkaitan budaya dan ekonomi lokal penting dalam pelestarian kawasan seperti Kotagede?",
+          "options": [
+            "Membantu tradisi tetap hidup dan relevan bagi warga",
+            "Menghapus kebutuhan menjaga situs fisik",
+            "Membatasi akses ruang publik"
+          ],
+          "answerIndex": 0,
+          "explanation": "Keberlanjutan ekonomi warga membantu tradisi dan ruang budaya terus dirawat."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Profil Kawasan Terkurasi",
+        "reference": "OpenStreetMap / Dokumentasi Budaya Daerah"
+      }
+    },
+    {
+      "id": "sangiran-jawa-tengah",
+      "name": "Situs Sangiran, Jawa Tengah",
+      "region": "Jawa Tengah",
+      "category": "sejarah",
+      "tags": ["fosil", "prasejarah", "geologi"],
+      "position": {
+        "lat": -7.4608,
+        "lng": 110.8378,
+        "focusZoom": 11
+      },
+      "summary": "Situs arkeologi dan paleontologi di Kabupaten Sragen dan Karanganyar yang menyimpan rekaman fosil serta lapisan geologi prasejarah.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Struktur Kubah Geologi",
+          "body": "Proses geologi menyingkap lapisan tanah purba yang menyimpan catatan kehidupan masa lalu."
+        },
+        {
+          "step": 2,
+          "title": "Laboratorium Alam Prasejarah",
+          "body": "Temuan fosil fauna, flora, dan hominid menjadikan Sangiran rujukan studi evolusi dan lingkungan purba."
+        }
+      ],
+      "keyTakeaway": "Lapisan geologi dan fosil membantu peneliti membaca perubahan lingkungan purba dari waktu ke waktu.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Kubah geologi dan situs penelitian prasejarah Sangiran"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Situs Sangiran",
+          "transcript": "Sangiran menyimpan lapisan sedimen dan fosil yang membantu memahami kehidupan prasejarah."
+        }
+      },
+      "questions": [
+        {
+          "id": "sangiran-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Bidang ilmu apa yang paling erat kaitannya dengan temuan fosil di Sangiran?",
+          "options": [
+            "Paleontologi dan arkeologi",
+            "Oseanografi modern",
+            "Astrofisika"
+          ],
+          "answerIndex": 0,
+          "explanation": "Sangiran menjadi rujukan penting dalam studi paleontologi dan arkeologi prasejarah."
+        },
+        {
+          "id": "sangiran-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Apa manfaat lapisan tanah/geologi di situs seperti Sangiran bagi ilmu pengetahuan?",
+          "options": [
+            "Membantu merekonstruksi urutan waktu dan lingkungan masa lalu",
+            "Menentukan prakiraan cuaca mingguan",
+            "Mengukur kedalaman laut lepas"
+          ],
+          "answerIndex": 0,
+          "explanation": "Stratigrafi lapisan tanah membantu ilmuwan menelusuri kronologi dan kondisi lingkungan purba."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Situs Warisan",
+        "reference": "OpenStreetMap / Katalog Situs Prasejarah Indonesia"
+      }
+    },
+    {
+      "id": "kawah-ijen-jawa-timur",
+      "name": "Kawah Ijen, Jawa Timur",
+      "region": "Jawa Timur",
+      "category": "ekosistem",
+      "tags": ["vulkanik", "belerang", "dataran tinggi"],
+      "position": {
+        "lat": -8.0581,
+        "lng": 114.2422,
+        "focusZoom": 11
+      },
+      "summary": "Kawasan pegunungan vulkanik di perbatasan Banyuwangi dan Bondowoso dengan danau kawah asam serta aktivitas gas belerang.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Ekosistem Pegunungan Vulkanik",
+          "body": "Ketinggian dan aktivitas panas bumi membentuk karakter vegetasi serta iklim mikro pegunungan."
+        },
+        {
+          "step": 2,
+          "title": "Danau Kawah & Gas Belerang",
+          "body": "Interaksi fluida hidrotermal dan gas vulkanik menciptakan fenomena alam khas sekaligus menuntut kewaspadaan."
+        }
+      ],
+      "keyTakeaway": "Kawasan vulkanik memiliki keunikan alam sekaligus risiko lingkungan yang perlu dipahami secara aman.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Bentang alam kawasan vulkanik Kawah Ijen"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Kawah Ijen",
+          "transcript": "Kawah Ijen menampilkan ekosistem dataran tinggi vulkanik dengan danau kawah dan aktivitas belerang."
+        }
+      },
+      "questions": [
+        {
+          "id": "ijen-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Zat mineral apa yang sangat menonjol di sekitar kawasan Kawah Ijen?",
+          "options": [
+            "Belerang",
+            "Batu kapur karang",
+            "Gambut pesisir"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kawah Ijen dikenal dengan endapan dan gas belerang dari aktivitas vulkaniknya."
+        },
+        {
+          "id": "ijen-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Mengapa pemahaman risiko lingkungan penting saat mempelajari kawasan vulkanik?",
+          "options": [
+            "Karena perubahan gas, cuaca, dan medan dapat berdampak pada keselamatan",
+            "Karena gunung berapi tidak memiliki vegetasi",
+            "Karena lokasi berada di bawah permukaan laut"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kawasan vulkanik aktif memiliki dinamika gas dan medan yang perlu diantisipasi."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Profil Kawasan Vulkanik",
+        "reference": "OpenStreetMap / Data Geopark & Lingkungan"
+      }
+    },
+    {
+      "id": "raja-ampat-papua-barat-daya",
+      "name": "Raja Ampat, Papua Barat Daya",
+      "region": "Papua Barat Daya",
+      "category": "ekosistem",
+      "tags": ["terumbu karang", "konservasi laut", "kepulauan"],
+      "position": {
+        "lat": -0.2346,
+        "lng": 130.5094,
+        "focusZoom": 9
+      },
+      "summary": "Gugusan pulau karst dan perairan tropis di Segitiga Terumbu Karang dengan keanekaragaman hayati laut yang tinggi.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Gugusan Pulau & Perairan Tropis",
+          "body": "Arus laut dan pulau-pulau kecil menciptakan habitat beragam bagi biota laut tropis."
+        },
+        {
+          "step": 2,
+          "title": "Tata Kelola Konservasi",
+          "body": "Perlindungan ekosistem laut melibatkan zona konservasi serta keterlibatan masyarakat pesisir."
+        }
+      ],
+      "keyTakeaway": "Perlindungan ekosistem laut bergantung pada tata kelola kawasan konservasi dan partisipasi masyarakat pesisir.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Gugusan pulau kecil dan perairan Raja Ampat"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Raja Ampat",
+          "transcript": "Raja Ampat memiliki kekayaan hayati laut tropis yang bergantung pada kelestarian terumbu karang dan pesisir."
+        }
+      },
+      "questions": [
+        {
+          "id": "rajaampat-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Ekosistem bahari apa yang menjadi salah satu kekuatan utama Raja Ampat?",
+          "options": [
+            "Terumbu karang dan keanekaragaman hayati laut",
+            "Hutan pinus pegunungan",
+            "Padang pasir sabana"
+          ],
+          "answerIndex": 0,
+          "explanation": "Perairan Raja Ampat dikenal memiliki kekayaan terumbu karang dan spesies laut yang tinggi."
+        },
+        {
+          "id": "rajaampat-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Apa peran masyarakat pesisir dalam menjaga keberlanjutan kawasan konservasi laut?",
+          "options": [
+            "Mendukung praktik pemanfaatan berkelanjutan dan penjagaan habitat",
+            "Menghilangkan seluruh aktivitas perikanan lokal",
+            "Mengeringkan laguna pesisir"
+          ],
+          "answerIndex": 0,
+          "explanation": "Keterlibatan warga setempat membantu menjaga aturan konservasi dan kelestarian habitat pesisir."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Kawasan Bahari",
+        "reference": "OpenStreetMap / Data Konservasi Pesisir & Laut"
+      }
+    },
+    {
+      "id": "subak-jatiluwih-bali",
+      "name": "Subak Jatiluwih, Bali",
+      "region": "Bali",
+      "category": "budaya",
+      "tags": ["irigasi subak", "terasering", "kearifan lokal"],
+      "position": {
+        "lat": -8.3667,
+        "lng": 115.1333,
+        "focusZoom": 12
+      },
+      "summary": "Bentang sawah terasering di Kabupaten Tabanan yang menerapkan sistem irigasi tradisional Subak berbasis kebersamaan dan nilai filosofis.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Manajemen Air Berbasis Komunitas",
+          "body": "Pembagian air irigasi diatur secara terstruktur agar seluruh petak sawah memperoleh pasokan seimbang."
+        },
+        {
+          "step": 2,
+          "title": "Harmoni Sosial & Lahan Pertanian",
+          "body": "Sistem Subak menyatukan aspek teknis pengairan, kelembagaan petani, dan nilai spiritual lokal."
+        }
+      ],
+      "keyTakeaway": "Pengelolaan sumber daya bersama dapat bertahan lama jika ditopang aturan adat dan keseimbangan lingkungan.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Sawah terasering dengan sistem irigasi Subak Jatiluwih"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Subak Jatiluwih",
+          "transcript": "Subak mengatur irigasi sawah terasering melalui kerja sama petani dan nilai keseimbangan lingkungan."
+        }
+      },
+      "questions": [
+        {
+          "id": "subak-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Apa inti dari sistem Subak dalam pengelolaan pertanian di Bali?",
+          "options": [
+            "Sistem irigasi dan pengelolaan air berbasis kebersamaan",
+            "Penangkapan ikan laut dalam",
+            "Pertambangan bawah tanah"
+          ],
+          "answerIndex": 0,
+          "explanation": "Subak mengatur pembagian air irigasi persawahan secara terorganisir dan selaras dengan nilai sosial-budaya."
+        },
+        {
+          "id": "subak-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Mengapa lanskap terasering seperti di Jatiluwih perlu dijaga tata airnya?",
+          "options": [
+            "Untuk mencegah erosi tanah dan menjaga produktivitas lahan miring",
+            "Untuk mengubah sawah menjadi area industri",
+            "Untuk menghentikan aliran air irigasi"
+          ],
+          "answerIndex": 0,
+          "explanation": "Pengaturan air yang baik pada lahan berundak membantu mencegah erosi dan menjaga kestabilan lahan."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Profil Warisan Budaya",
+        "reference": "OpenStreetMap / Dokumentasi Warisan Budaya Pertanian"
+      }
+    },
+    {
+      "id": "muaro-jambi-jambi",
+      "name": "Cagar Budaya Muaro Jambi",
+      "region": "Jambi",
+      "category": "sejarah",
+      "tags": ["percandian", "kanal kuno", "jalur sungai"],
+      "position": {
+        "lat": -1.4833,
+        "lng": 103.6667,
+        "focusZoom": 11
+      },
+      "summary": "Kompleks percandian dan kanal kuno di tepi Batang Hari yang mencerminkan pusat keagamaan dan konektivitas perairan masa lalu.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Jaringan Kanal & Struktur Bata",
+          "body": "Kanal kuno dan gugusan candi memperlihatkan perencanaan tata air dan aktivitas kawasan yang luas."
+        },
+        {
+          "step": 2,
+          "title": "Konektivitas Jalur Sungai",
+          "body": "Kedekatan dengan aliran sungai besar mendukung mobilitas, pertukaran budaya, dan niaga pada masanya."
+        }
+      ],
+      "keyTakeaway": "Jejak kanal dan struktur bata kuno menunjukkan pentingnya jalur air dalam konektivitas sejarah.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Kompleks percandian dan kanal kuno Muaro Jambi"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Muaro Jambi",
+          "transcript": "Muaro Jambi memperlihatkan jejak percandian dan kanal kuno yang terhubung dengan jalur sungai."
+        }
+      },
+      "questions": [
+        {
+          "id": "muarojambi-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Jalur transportasi apa yang sangat berperan dalam perkembangan kawasan Muaro Jambi pada masa lalu?",
+          "options": [
+            "Jalur sungai dan perairan",
+            "Jalur kereta bawah tanah",
+            "Jalur tol antarpulau"
+          ],
+          "answerIndex": 0,
+          "explanation": "Letaknya di kawasan aliran sungai mendukung mobilitas dan perdagangan pada masa sejarah."
+        },
+        {
+          "id": "muarojambi-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Apa fungsi kanal kuno yang ditemukan di kawasan situs seperti Muaro Jambi?",
+          "options": [
+            "Mendukung tata air, aksesibilitas, dan penghubung antarbagian kawasan",
+            "Menjadi jalur penerbangan",
+            "Menyimpan limbah industri modern"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kanal berperan penting dalam pengaturan air dan mobilitas di dalam kawasan bersejarah."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Cagar Budaya",
+        "reference": "OpenStreetMap / Katalog Cagar Budaya"
+      }
+    },
+    {
+      "id": "tn-tanjung-puting-kalteng",
+      "name": "TN Tanjung Puting, Kalimantan Tengah",
+      "region": "Kalimantan Tengah",
+      "category": "ekosistem",
+      "tags": ["orangutan", "hutan rawa gambut", "konservasi"],
+      "position": {
+        "lat": -2.7667,
+        "lng": 111.9667,
+        "focusZoom": 10
+      },
+      "summary": "Kawasan konservasi di Kabupaten Kotawaringin Barat yang melindungi hutan tropis, rawa gambut, dan habitat satwa liar termasuk orangutan.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Hutan Tropis & Rawa Gambut",
+          "body": "Ekosistem hutan dataran rendah dan gambut menyimpan keanekaragaman hayati serta cadangan karbon."
+        },
+        {
+          "step": 2,
+          "title": "Habitat Satwa & Penelitian",
+          "body": "Kawasan ini menjadi pusat rehabilitasi, pemantauan satwa, dan studi ekologi hutan tropis."
+        }
+      ],
+      "keyTakeaway": "Menjaga hutan tropis dan gambut berarti melindungi rumah satwa liar sekaligus keseimbangan tata air dan iklim.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Kawasan konservasi hutan tropis dan sungai di Tanjung Puting"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Tanjung Puting",
+          "transcript": "Tanjung Puting melindungi ekosistem hutan tropis dan satwa endemik di Kalimantan Tengah."
+        }
+      },
+      "questions": [
+        {
+          "id": "tanjungputing-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Satwa ikonik apa yang erat kaitannya dengan upaya konservasi di Tanjung Puting?",
+          "options": [
+            "Orangutan",
+            "Pinguin",
+            "Unta gurun"
+          ],
+          "answerIndex": 0,
+          "explanation": "Tanjung Puting dikenal sebagai salah satu kawasan penting perlindungan dan studi orangutan."
+        },
+        {
+          "id": "tanjungputing-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Mengapa ekosistem hutan rawa gambut penting dijaga kelestariannya?",
+          "options": [
+            "Berperan dalam penyimpanan karbon, tata air, dan habitat keanekaragaman hayati",
+            "Menghasilkan pasir laut",
+            "Menghambat pertumbuhan seluruh tanaman"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ekosistem gambut dan hutan tropis penting bagi penyimpanan karbon, regulasi air, dan keanekaragaman hayati."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Kawasan Konservasi",
+        "reference": "OpenStreetMap / Data Taman Nasional & Konservasi"
+      }
+    },
+    {
+      "id": "komodo-nusa-tenggara-timur",
+      "name": "Kepulauan Komodo, NTT",
+      "region": "Nusa Tenggara Timur",
+      "category": "ekosistem",
+      "tags": ["komodo", "sabana", "perairan nusatenggara"],
+      "position": {
+        "lat": -8.55,
+        "lng": 119.4833,
+        "focusZoom": 10
+      },
+      "summary": "Gugusan pulau di Nusa Tenggara Timur yang memadukan bukit sabana kering, perairan laut kaya hayati, dan habitat biawak komodo.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Bentang Sabana & Perbukitan",
+          "body": "Iklim yang relatif lebih kering membentuk padang rumput/sabana dan perbukitan berbatu yang khas."
+        },
+        {
+          "step": 2,
+          "title": "Ekosistem Darat & Laut Berdampingan",
+          "body": "Interaksi daratan pulau dan perairan sekitarnya menuntut pengelolaan wisata serta konservasi yang seimbang."
+        }
+      ],
+      "keyTakeaway": "Pelestarian spesies khas pulau membutuhkan keseimbangan antara perlindungan habitat alami dan pengelolaan kunjungan.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Perbukitan sabana dan perairan di Kepulauan Komodo"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Kepulauan Komodo",
+          "transcript": "Kepulauan Komodo menyatukan bentang sabana kering, perairan laut, dan habitat satwa purba."
+        }
+      },
+      "questions": [
+        {
+          "id": "komodo-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Satwa reptil purba apa yang menjadi ciri khas Kepulauan Komodo?",
+          "options": [
+            "Komodo (Varanus komodoensis)",
+            "Bunglon taman",
+            "Kura-kura darat gurun"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kepulauan Komodo merupakan habitat alami utama biawak komodo."
+        },
+        {
+          "id": "komodo-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Bentang alam darat apa yang banyak dijumpai di pulau-pulau kawasan Komodo?",
+          "options": [
+            "Perbukitan dan padang sabana",
+            "Hutan hujan rawa gambut luas",
+            "Gletser es abadi"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kawasan ini memiliki lanskap perbukitan dan sabana yang dipengaruhi iklim Nusa Tenggara."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Kawasan Konservasi",
+        "reference": "OpenStreetMap / Data Taman Nasional & Geospasial"
+      }
+    },
+    {
+      "id": "desa-adat-wae-rebo-ntt",
+      "name": "Wae Rebo, Nusa Tenggara Timur",
+      "region": "Nusa Tenggara Timur",
+      "category": "budaya",
+      "tags": ["mbaru niang", "arsitektur adat", "komunitas pegunungan"],
+      "position": {
+        "lat": -8.7689,
+        "lng": 120.2844,
+        "focusZoom": 12
+      },
+      "summary": "Kampung adat di dataran tinggi Kabupaten Manggarai yang dikenal dengan rumah adat kerucut Mbaru Niang dan kehidupan komunal.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Arsitektur Rumah Adat Mbaru Niang",
+          "body": "Bentuk bangunan kerucut bertingkat dirancang menyesuaikan iklim pegunungan dan fungsi sosial keluarga besar."
+        },
+        {
+          "step": 2,
+          "title": "Kehidupan Komunal di Pegunungan",
+          "body": "Letaknya di ketinggian membuat tradisi gotong royong dan tata aturan adat menjadi pengikat utama komunitas."
+        }
+      ],
+      "keyTakeaway": "Arsitektur tradisional mencerminkan adaptasi manusia terhadap iklim lokal sekaligus nilai kebersamaan.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Permukiman adat Mbaru Niang di Wae Rebo"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Wae Rebo",
+          "transcript": "Wae Rebo menampilkan rumah adat kerucut Mbaru Niang di kawasan pegunungan Manggarai."
+        }
+      },
+      "questions": [
+        {
+          "id": "waerebo-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Apa nama rumah adat berbentuk kerucut yang ikonik di Wae Rebo?",
+          "options": [
+            "Mbaru Niang",
+            "Rumah Gadang",
+            "Joglo"
+          ],
+          "answerIndex": 0,
+          "explanation": "Mbaru Niang adalah rumah adat tradisional masyarakat Manggarai di Wae Rebo."
+        },
+        {
+          "id": "waerebo-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Di wilayah geografis seperti apa kampung adat Wae Rebo berada?",
+          "options": [
+            "Kawasan pegunungan / dataran tinggi",
+            "Pulau karang terumbu lepas",
+            "Delta sungai rawa"
+          ],
+          "answerIndex": 0,
+          "explanation": "Wae Rebo berada di kawasan pegunungan tinggi di Kabupaten Manggarai, NTT."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Profil Kampung Adat",
+        "reference": "OpenStreetMap / Dokumentasi Budaya & Arsitektur Nusantara"
+      }
+    },
+    {
+      "id": "benteng-fort-rotterdam-makassar",
+      "name": "Benteng Fort Rotterdam, Sulawesi Selatan",
+      "region": "Sulawesi Selatan",
+      "category": "sejarah",
+      "tags": ["arsitektur benteng", "sejarah maritim", "makassar"],
+      "position": {
+        "lat": -5.1342,
+        "lng": 119.4053,
+        "focusZoom": 14
+      },
+      "summary": "Situs cagar budaya bersejarah di pesisir Kota Makassar yang menyimpan jejak arsitektur pertahanan dan dinamika jalur maritim.",
+      "storySections": [
+        {
+          "step": 1,
+          "title": "Posisi Strategis di Pesisir",
+          "body": "Keberadaannya di tepi laut mencerminkan pentingnya kawasan pesisir dalam jalur pelayaran dan perdagangan."
+        },
+        {
+          "step": 2,
+          "title": "Ruang Sejarah & Edukasi Publik",
+          "body": "Kompleks bangunan bersejarah ini kini berfungsi sebagai ruang pelestarian warisan dan pembelajaran sejarah."
+        }
+      ],
+      "keyTakeaway": "Bangunan bersejarah di kawasan pesisir merekam perjalanan jalur pelayaran, pertahanan, dan interaksi budaya.",
+      "media": {
+        "coverImage": {
+          "url": "",
+          "caption": "Kompleks cagar budaya Benteng Fort Rotterdam di Makassar"
+        },
+        "audio": {
+          "url": "",
+          "title": "Narasi Singkat: Fort Rotterdam",
+          "transcript": "Benteng Fort Rotterdam di Makassar menjadi saksi sejarah maritim dan arsitektur cagar budaya."
+        }
+      },
+      "questions": [
+        {
+          "id": "rotterdam-q1",
+          "type": "multiple_choice",
+          "difficulty": "mudah",
+          "question": "Di kota mana situs cagar budaya Benteng Fort Rotterdam berada?",
+          "options": [
+            "Makassar",
+            "Banjarmasin",
+            "Jayapura"
+          ],
+          "answerIndex": 0,
+          "explanation": "Fort Rotterdam terletak di kawasan pesisir Kota Makassar, Sulawesi Selatan."
+        },
+        {
+          "id": "rotterdam-q2",
+          "type": "multiple_choice",
+          "difficulty": "menengah",
+          "question": "Mengapa lokasi pesisir seperti Makassar memiliki arti penting dalam sejarah?",
+          "options": [
+            "Menjadi simpul jalur pelayaran, perdagangan, dan pertemuan budaya",
+            "Tidak memiliki akses ke jalur air",
+            "Berada di puncak gunung es"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kawasan pesisir strategis sering menjadi titik hubung jalur laut dan interaksi antardaerah."
+        }
+      ],
+      "source": {
+        "label": "Koordinat & Data Cagar Budaya",
+        "reference": "OpenStreetMap / Data Cagar Budaya Kota Makassar"
+      }
+    }
+  ]
+}
